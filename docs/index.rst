@@ -3,12 +3,15 @@
 Orthographic Plotter
 ======================================
 
-.. image:: _static/images/orthographic_plotter_demo.gif
-   :alt: Dragging the axis guides onto an isometric drawing to match the camera
+.. image:: _static/images/splash.jpg
+   :alt: Orthographic Plotter
 
 ---------------------------------
 What is Orthographic Plotter?
 ---------------------------------
+
+.. image:: _static/images/orthographic_plotter_demo.gif
+   :alt: Dragging the axis guides onto an isometric drawing to match the camera
 
 Orthographic Plotter matches a Blender orthographic camera to an axonometric drawing: an
 isometric, dimetric or trimetric illustration, a piece of isometric game or pixel art, or a
