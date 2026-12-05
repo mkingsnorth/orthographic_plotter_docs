@@ -4,6 +4,11 @@
 Quick Start
 #################
 
+.. image:: _static/images/quick_start.gif
+   :alt: Clicking Plot Orthographic, then dragging the ends of the guides and the origin point onto an isometric drawing
+
+Click **Plot Orthographic**, drag the guides onto the drawing, and the camera matches it. Step by step:
+
 #. :ref:`Install<installation>` the add-on if you haven't already.
 #. Select a camera, or add one with *Add ‣ Camera*. It doesn't need to be orthographic yet.
 #. In the camera's *Object Data* properties, tick *Background Images*, click *Add Image* and open
